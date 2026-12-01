@@ -1,0 +1,27 @@
+{
+  "name": "claude-video-editing-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "High-craft hand-drawn video editor animation (claude_剪视频过程motion) faithfully recreated with editable Remotion SVG components, 10-beat comedy choreography, 2D virtual camera, and LXGW WenKai typography.",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "check": "tsc --noEmit",
+    "render": "remotion render src/index.ts ClaudeVideoEditing out/claude-video-editing.mp4 --codec=h264 --crf=18",
+    "render:hd": "remotion render src/index.ts ClaudeVideoEditing out/claude-video-editing-1080p.mp4 --codec=h264 --crf=18 --scale=1.5",
+    "still": "remotion still src/index.ts ClaudeVideoEditing docs/preview.png --frame=885"
+  },
+  "dependencies": {
+    "@fontsource/lxgw-wenkai": "^5.3.0",
+    "@remotion/cli": "4.0.532",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.532"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}
